@@ -1,0 +1,3 @@
+- if they are consumed, the amount in your inventory is reduced by 1
+- consumption might be not allowed, f.e. if the player is sated
+- on consumption the item might apply a effect
