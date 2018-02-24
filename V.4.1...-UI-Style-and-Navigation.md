@@ -1,0 +1,4 @@
+- Navigation between UI-elements should be possible with arrows
+- Use "Fire1" to push button
+- Use "Cancle" to go back
+- Mouse and touch support for pressing buttons
