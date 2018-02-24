@@ -8,8 +8,8 @@ Welcome to the CoCJnF wiki!
 
 About editing the wiki:
 
-    each page should be prefixed by a letter and header number to make use of the automatic sorting in the sidebar 
-
+Each page should be prefixed by a letter and header number to make use of the automatic sorting in the sidebar.
+ 
 A = Home 
 
 B = How to install 
