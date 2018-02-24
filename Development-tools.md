@@ -1,2 +1,0 @@
-- Blender 2.79
-- Unity 2017.3
