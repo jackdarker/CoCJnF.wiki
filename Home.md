@@ -2,9 +2,9 @@
 
 Welcome to the CoCJnF wiki!
 
-    How to play
+    [How to play](https://github.com/jackdarker/CoCJnF/wiki/C.1-How-to-play)
 
-    Development wiki
+    [Development Wiki](https://github.com/jackdarker/CoCJnF/wiki/V.0-Development-Wiki)
 
 About editing the wiki:
 
